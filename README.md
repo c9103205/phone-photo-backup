@@ -5,6 +5,12 @@
 
 用 USB 傳輸線把 Android 手機的照片、影片備份到 Mac 或外接硬碟。會讀取手機內建儲存空間與記憶卡的 `DCIM`、`Pictures`。只讀取手機，不會刪除或修改手機裡的檔案。
 
+<img src="images/albums.png" width="640" alt="App 主畫面：列出手機相簿，可以勾選要備份的相簿並開始備份">
+
+第一次使用時，會依手機品牌一步步教你怎麼設定：
+
+<img src="images/guide.png" width="640" alt="App 教學畫面：選擇手機品牌後，顯示開啟 USB 偵錯的步驟">
+
 ## 安裝與使用
 
 需要 macOS 12 以上，Intel 與 Apple Silicon 都可以。
