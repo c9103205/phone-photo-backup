@@ -16,7 +16,7 @@
 需要 macOS 12 以上，Intel 與 Apple Silicon 都可以。
 
 1. 下載 [PhonePhotoBackup.dmg](https://github.com/c9103205/phone-photo-backup/releases/latest/download/PhonePhotoBackup.dmg)，打開後把「手機照片備份」拖到「應用程式」。
-2. 第一次打開時，macOS 會說無法驗證開發者。先關掉視窗，再到「系統設定」→「隱私權與安全性」，往下捲按「強制打開」。
+2. 因為本作者是清寒的軟體工作者，沒有錢買apple授權，第一次打開時，macOS 會說無法驗證開發者。先關掉視窗，再到「系統設定」→「隱私權與安全性」，往下捲按「強制打開」。
 3. 照畫面指示接上手機、勾選相簿、按「開始備份」。
 
 重複執行只會備份新檔案。同名但內容大小不同的檔案會另存成「檔名 (2)」，不會覆蓋。
