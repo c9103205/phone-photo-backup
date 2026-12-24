@@ -31,12 +31,6 @@
 
 需要商業授權，請在 [Issues](https://github.com/c9103205/phone-photo-backup/issues) 聯絡。軟體依現狀提供，不附任何保證。以上為摘要，以 [LICENSE](LICENSE) 英文原文為準。
 
-安裝檔另外包含以下第三方元件，各自適用原本的授權：
-
-- [Qt](https://www.qt.io/licensing/open-source-lgpl-obligations) 與 [PySide6](https://doc.qt.io/qtforpython-6/)：LGPL v3
-- [Python](https://docs.python.org/3/license.html)：PSF License
-- [PyInstaller](https://pyinstaller.org/en/stable/license.html) 啟動程式：GPL v2，附帶允許散布打包成品的例外條款
-
 Android Platform-Tools（adb）不包含在安裝檔內，由使用者自行從 Google 下載，適用 Google 的授權條款。
 
 本專案與 Google、Samsung 及其他手機品牌無關。
